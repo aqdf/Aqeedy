@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Aqeedz | Mobile phones and accessories online</title>
+  <meta name="description" content="Browse mobile phones, earbuds, chargers, cases and smartwatches. Check stock and order online with delivery in Sri Lanka.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aqeedz: phones and accessories">
+  <meta property="og:description" content="Check live stock and order phones and accessories online.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"OnlineStore","name":"Aqeedz","description":"Online mobile phone and accessories shop"}</script>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-row">
+    <a class="logo" href="./">Aqeed<span>Z</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="#shop">Shop</a><a href="#how">How to order</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <button type="button" class="icon-btn" id="theme-toggle" aria-pressed="false" aria-label="Dark theme"><span aria-hidden="true">◐</span></button>
+    <button type="button" class="icon-btn" id="cart-button" aria-haspopup="dialog">Cart <span class="count" id="cart-count">0</span></button>
+    <button type="button" class="icon-btn" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero section" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="hero-title">Your next phone, and everything that goes with it</h1>
+        <p>See what is in stock, build your cart and send your order in a couple of minutes.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#shop">Shop now</a>
+          <a class="btn ghost" href="#how">How ordering works</a>
+        </div>
+      </div>
+      <img src="assets/images/phone-indigo.svg" alt="" width="280" height="280">
+    </div>
+  </section>
+
+  <section class="section container" aria-labelledby="cat-title">
+    <h2 id="cat-title">Shop by category</h2>
+    <ul class="categories">
+      <li><a href="#shop" data-category="phones">Phones</a></li>
+      <li><a href="#shop" data-category="audio">Audio</a></li>
+      <li><a href="#shop" data-category="power">Power &amp; cables</a></li>
+      <li><a href="#shop" data-category="protection">Cases &amp; protection</a></li>
+      <li><a href="#shop" data-category="wearables">Wearables</a></li>
+    </ul>
+  </section>
+
+  <section class="section container" id="shop" aria-labelledby="shop-title">
+    <h2 id="shop-title">Our stock</h2>
+    <noscript><p>Please turn on JavaScript to see products and order.</p></noscript>
+    <form class="filters" id="filters" role="search">
+      <div><label for="q">Search</label><input type="search" id="q" name="q" placeholder="e.g. charger"></div>
+      <div><label for="category">Category</label><select id="category" name="category"><option value="">All categories</option></select></div>
+      <div><label for="sort">Sort by</label>
+        <select id="sort" name="sort">
+          <option value="featured">Featured</option><option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option><option value="name">Name</option>
+        </select></div>
+      <label class="check"><input type="checkbox" name="available"> In stock only</label>
+      <button type="reset" class="btn ghost">Reset filters</button>
+    </form>
+    <p class="muted" id="result-count" role="status"></p>
+    <p id="no-results" hidden>Nothing matches. Try a different word or reset the filters.</p>
+    <ul class="grid" id="product-grid"></ul>
+  </section>
+
+  <section class="section container" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">How to order</h2>
+    <ol class="steps">
+      <li><h3>Choose</h3><p>Add items to your cart. Stock is shown on each product.</p></li>
+      <li><h3>Send</h3><p>Enter delivery details and send the order to us on WhatsApp.</p></li>
+      <li><h3>Confirm</h3><p>We confirm price and stock, then arrange delivery.</p></li>
+    </ol>
+  </section>
+
+  <section class="section container" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions</h2>
+    <details><summary>Do I pay on this website?</summary><p>No. Choose cash on delivery or bank transfer, and we confirm before you pay.</p></details>
+    <details><summary>Is my order final when I send it?</summary><p>It is final once we reply to confirm price and stock.</p></details>
+    <details><summary>What does delivery cost?</summary><p>A flat fee, free for larger orders. Your cart shows the exact amount.</p></details>
+  </section>
+</main>
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <h2>Contact us</h2>
+    <p class="muted">Add your shop address, opening hours, phone number and returns policy here.</p>
+    <p class="muted">Aqeedz is a demo store with sample products and prices.</p>
+  </div>
+</footer>
+
+<dialog id="product-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-head"><button type="button" class="icon-btn" data-close aria-label="Close details">✕</button></div>
+  <div id="dialog-body"></div>
+</dialog>
+
+<dialog id="cart-dialog" class="drawer" aria-labelledby="cart-title">
+  <div class="dialog-head"><h2 id="cart-title">Your cart</h2><button type="button" class="icon-btn" data-close aria-label="Close cart">✕</button></div>
+  <p id="cart-empty">Your cart is empty.</p>
+  <ul class="lines" id="cart-lines" tabindex="-1"></ul>
+  <div id="cart-footer"><dl class="totals" id="cart-totals"></dl><a class="btn" href="checkout.html">Checkout</a></div>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="js/config.js" defer></script>
+<script src="js/products.js" defer></script>
+<script src="js/store.js" defer></script>
+<script src="js/shop.js" defer></script>
+</body>
+</html>

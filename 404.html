@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found | Aqeedz</title>
+  <style>body{font:1rem/1.6 system-ui,sans-serif;max-width:32rem;margin:4rem auto;padding:0 1rem;color-scheme:light dark}</style>
+</head>
+<body>
+  <main>
+    <h1>Page not found</h1>
+    <p>That address does not exist. <a id="home" href="/">Go to the shop</a></p>
+  </main>
+  <script>
+    // GitHub project sites live under /repository-name/, so work out the home address.
+    if (location.hostname.endsWith('.github.io')) {
+      var repo = location.pathname.split('/')[1];
+      if (repo) document.getElementById('home').href = '/' + repo + '/';
+    }
+  </script>
+</body>
+</html>
