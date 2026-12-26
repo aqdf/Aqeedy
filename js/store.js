@@ -20,7 +20,7 @@ function el(tag, props = {}, ...children) {
 const money = (n) => `${CONFIG.currency} ${n.toLocaleString('en-LK')}`;
 const findProduct = (id) => PRODUCTS.find((p) => p.id === id);
 const productImage = (p, size) =>
-  el('img', { src: `assets/images/${p.image}`, alt: '', width: size, height: size, loading: 'lazy' });
+  el('img', { src: /^https:\/\//.test(p.image) ? p.image : `assets/images/${p.image}`, alt: p.name, width: size, height: size, loading: 'lazy' });
 
 /* ---------- Cart: stored as { productId: quantity } ---------- */
 const Cart = (() => {

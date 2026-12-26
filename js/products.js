@@ -12,10 +12,10 @@ const CATEGORIES = Object.freeze({
 });
 
 const PRODUCTS = Object.freeze([
-  { id: 'nova-x5', name: 'Nova X5 5G', category: 'phones', price: 89900, stock: 6, image: 'phone-indigo.svg',
-    summary: '6.6" AMOLED, 8 GB RAM, 256 GB', specs: ['5000 mAh battery', '50 MP camera', '1 year warranty'] },
-  { id: 'nova-lite', name: 'Nova Lite', category: 'phones', price: 42500, stock: 12, image: 'phone-teal.svg',
-    summary: '6.5" LCD, 4 GB RAM, 128 GB', specs: ['5000 mAh battery', 'Dual SIM', '1 year warranty'] },
+  { id: 'redmi-note-14', name: 'Xiaomi Redmi Note 14', category: 'phones', price: 89900, stock: 6, image: 'https://cdn.akakce.com/z/xiaomi/xiaomi-redmi-note-14-256-gb-siyah.jpg',
+    summary: '6.67" AMOLED, up to 120 Hz, 8 GB RAM, 256 GB', specs: ['108 MP triple rear camera', '5500 mAh battery', '33 W turbo charging'] },
+  { id: 'galaxy-a16-5g', name: 'Samsung Galaxy A16 5G', category: 'phones', price: 72500, stock: 12, image: 'https://www.proshop.nl/Images/1600x1200/3325456_926218bcc75e.jpg',
+    summary: '6.7" Super AMOLED, 90 Hz, 128 GB', specs: ['5G connectivity', '50 MP main camera', '5000 mAh battery'] },
   { id: 'orbit-pro', name: 'Orbit Pro', category: 'phones', price: 159900, stock: 2, image: 'phone-slate.svg',
     summary: '6.7" OLED, 12 GB RAM, 512 GB', specs: ['Telephoto camera', 'Wireless charging', '1 year warranty'] },
   { id: 'orbit-mini', name: 'Orbit Mini', category: 'phones', price: 67900, stock: 0, image: 'phone-coral.svg',
