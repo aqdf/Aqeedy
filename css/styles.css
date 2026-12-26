@@ -112,6 +112,9 @@ details p { margin: var(--s1) 0 0; }
 .site-footer { border-top: 1px solid var(--border); padding-block: var(--s4); background: #181818; }
 .footer-contact { margin: 0 0 var(--s1); color: var(--muted); font-style: normal; }
 .footer-contact a { color: var(--text); }
+.contact-form { width: min(100%, 36rem); margin-top: var(--s3); }
+.contact-form textarea { resize: vertical; }
+.contact-honeypot { display: none; }
 .footer-credit { margin: var(--s3) 0 0; padding-top: var(--s2); border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; }
 
 /* 8. Dialogs, cart, toast */
